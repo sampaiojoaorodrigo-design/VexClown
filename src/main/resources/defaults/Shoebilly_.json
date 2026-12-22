@@ -1,0 +1,28 @@
+// KIT DO SHOEBILLY_
+// Onde colocar: <pasta do jogo ou do servidor>/config/vexbot/kits/Shoebilly_.json
+// Pode editar ou substituir com o jogo aberto; vale no próximo spawn.
+//
+// "mode" escolhe a origem do kit:
+//   "items"  -> usa a lista "items" abaixo
+//   "vexbot" -> usa um kit salvo no VexBot (campo "vexbotKit")
+//   "kitid"  -> usa um código de /vexbot getkitid (campo "kitId")
+//
+// Cada linha de "items" é  "slot": "item[componentes] quantidade"
+// Slots: armor.head/chest/legs/feet, weapon.offhand, hotbar.0-8, inventory.0-26
+// Os itens abaixo são só um EXEMPLO, troque pelos do kit real.
+{
+  "mode": "items",
+  "vexbotKit": "Shoebilly_",
+  "kitId": "",
+  "items": {
+    "armor.head": "minecraft:netherite_helmet[enchantments={\"minecraft:protection\":4,\"minecraft:unbreaking\":3}]",
+    "armor.chest": "minecraft:netherite_chestplate[enchantments={\"minecraft:protection\":4,\"minecraft:unbreaking\":3}]",
+    "armor.legs": "minecraft:netherite_leggings[enchantments={\"minecraft:protection\":4,\"minecraft:unbreaking\":3}]",
+    "armor.feet": "minecraft:netherite_boots[enchantments={\"minecraft:protection\":4,\"minecraft:feather_falling\":4}]",
+    "hotbar.0": "minecraft:netherite_sword[enchantments={\"minecraft:sharpness\":5}]",
+    "hotbar.1": "minecraft:netherite_axe[enchantments={\"minecraft:sharpness\":5}]",
+    "hotbar.2": "minecraft:golden_apple 64",
+    "hotbar.3": "minecraft:ender_pearl 16",
+    "weapon.offhand": "minecraft:totem_of_undying"
+  }
+}
